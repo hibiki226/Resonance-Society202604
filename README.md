@@ -16,7 +16,7 @@
 2026/4/10:初期リリース2026/4/10<BR>
 2026/07/01:本文修正（原本ログ→告知ログ）2026/07/01<BR>
 2026/08/03:【補足説明】以下の修正とリリース 2026/08/03  PDFのみ更新<BR>
-2026/11/02:基底公理・構造公理・定理・尊厳の定式化 等とリリース 2026/11/02 <BR>
+2026/11/02:基底公理・構造公理・定理・尊厳の定式化 等とリリース 2026/11/02 PDFのみ更新 <BR>
 2026/12/03:大域的知性代謝統一理論（AMORE-GUT） 等とリリース 2026/12/09   PDFのみ更新<BR>
 
 This charter states that "living true to oneself" is synonymous with "world peace (at least a society where everyone can accept the incompetence of others)."  
