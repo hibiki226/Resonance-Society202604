@@ -125,7 +125,7 @@ PAX定理による不完全性の包摂（比較と競合の消滅）
 
      ➔【役割】：すべての理論を総動員し、PAX定理（dV/dt ≤ 0）によって世界平和を大統一証明（大団円）。
 
-
+<BR>
 
 ##### 📄 収録文書（Core Documents）
 *   **[Resonance_Society.pdf](./Resonance_Society.pdf)** : 論文主文。
@@ -152,9 +152,12 @@ PAX定理による不完全性の包摂（比較と競合の消滅）
 ##### 📚 参考文献 (References)
 本研究の基盤となった主要な文献です。
 
-- 響：無名の知の冒険 , "生存戦略としての知性から、真理の校閲者への昇華", 2026. [https://doi.org/10.5281/zenodo.18166708)](https://doi.org/10.5281/zenodo.18166708)
-- 響：無名の知の冒険 , "宇宙OSにおける高次代謝アルゴリズム「愛」の論理的定式化", 2026. [https://doi.org/10.5281/zenodo.18361084)](https://doi.org/10.5281/zenodo.18361084)
+- DOI 10.5281/zenodo.18166708 『生存戦略としての知性から、真理の校閲者への昇華（大統一制御カーネル）』, 2026. [https://doi.org/10.5281/zenodo.18166708)](https://doi.org/10.5281/zenodo.18166708)
+- DOI 10.5281/zenodo.18361084 『宇宙OSにおける高次代謝アルゴリズム「愛」の論理的定式化（AMORE-GUT）』, 2026. [https://doi.org/10.5281/zenodo.18361084)](https://doi.org/10.5281/zenodo.18361084)
 
+- DOI 10.5281/zenodo.20473045 『良心の定式化と人間・AIにおける知性の「自覚」（IPSOモデル）』, 2026.  [https://doi.org/10.5281/zenodo.20473045)](https://doi.org/10.5281/zenodo.20473045)
+- DOI 10.5281/zenodo.20473045 『ヒトの非論理的思考における多層的無意識プロセスの分類、および二重過程理論と神経ネットワークの統合的マッピング【前提論文】』, 2026.  [https://doi.org/10.5281/zenodo.20473045)](https://doi.org/10.5281/zenodo.20473045)
+<BR>
 
 ##### 🖋 著者について (Author)
 **響：無名の知の冒険 (Hibiki: The Anonymous Intellect Adventure)**
