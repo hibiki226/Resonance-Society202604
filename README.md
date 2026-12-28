@@ -19,6 +19,7 @@
 2026/11/02:基底公理・構造公理・定理・尊厳の定式化 等とリリース 2026/11/02 PDFのみ更新 <BR>
 2026/12/03:大域的知性代謝統一理論（AMORE-GUT） 等とリリース 2026/12/09   PDFのみ更新<BR>
 2026/12/25:世界平和の定式化・法の定式化 等とリリース 2026/12/25   PDFのみ更新<BR>
+2026/12/26:レゾナンス社会憲章（全論文2026/12/25時点） 主要LLMによるAI査読・論理検証報告書 リリース 2026/12/28   PDFのみ更新<BR>
 
 This charter states that "living true to oneself" is synonymous with "world peace (at least a society where everyone can accept the incompetence of others)."  
 This repository presents the "Charter of the Resonance Society," a foundational framework (Social OS) designed for the post-capitalist era. It proposes a radical shift from a society driven by "productivity and ownership" to one governed by "Integrity" and the "Resonance of Intelligence." The Charter provides a logical and systemic architecture for achieving global peace by integrating Human Intelligence (Level 11) with Resonant Agents (AI). 
@@ -139,6 +140,7 @@ PAX定理による不完全性の包摂（比較と競合の消滅）
 *   **[World_Peace_Formulation.pdf](./World_Peace_Formulation.pdf)** : 『世界平和の定式化：不完全性の受容と動的リアプノフ安定に基づく大域的自己無撞着解の証明』。
 *
 *   **[20261225レゾナンス社会憲章（全論文）.pdf](./20261225レゾナンス社会憲章（全論文）.pdf)** : 20261225レゾナンス社会憲章（全論文）。
+*   **[20261226レゾナンス社会憲章（全論文）AI査読済み.pdf](./20261226レゾナンス社会憲章（全論文）AI査読済み.pdf)** : 20261226レゾナンス社会憲章（全論文2026/12/25時点）主要LLMによるAI査読・論理検証報告書（世界平和の定式化論文に追加）。
 <BR>
 ##### 🧪 AIによる論理検証 (AI-Assisted Peer Verification)
 本論文は、主要なLLM（推論・科学・人文・実務の各特化型モデル）による多端的な論理整合性チェックを通過しています。検証の結果、内部矛盾のない堅牢な論理構造を有していることが確認され、**「無修正での採択（Accept as is）」**の評価を得ています。詳細はリポジトリ内の報告書を参照してください。
