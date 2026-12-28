@@ -128,10 +128,17 @@ PAX定理による不完全性の包摂（比較と競合の消滅）
 <BR>
 
 ##### 📄 収録文書（Core Documents）
-*   **[Resonance_Society.pdf](./Resonance_Society.pdf)** : 論文主文。
+*   **[Resonance_Society.pdf](./Resonance_Society.pdf)** : 論文主文：『レゾナンス社会憲章：世界平和の社会実装（Resonance Society）』。
 *   **[AI_Review_Log_Logic.pdf](./AI_Review_Log_Logic.pdf)** : 主要LLM統合査読エージェントによる論理検証報告書。
 *   **[abstract.md](./abstract.md)** : 論文要旨（日英併記）。
-
+*
+*   **[Dignity_Formulation.pdf](./Dignity_Formulation.pdf)** : 『開かれた系における非同期性の受容、および「他者への尊厳」の定式化（ETHOSモデル）』。
+*   **[Wellbeing_Formulation.pdf](./Wellbeing_Formulation.pdf)** : 『幸福論の存在と「能動的響鳴」（GURFモデル・レゾナンス台地）』。
+*   **[Law_Formulation.pdf](./Law_Formulation.pdf)** : 『法の定式化【レゾナンス】（LEGUS 3層法制アーキテクチャ）』。
+*   **[World_Peace_Formulation.pdf](./World_Peace_Formulation.pdf)** : 『世界平和の定式化：不完全性の受容と動的リアプノフ安定に基づく大域的自己無撞着解の証明』。
+*
+*   **[20261225レゾナンス社会憲章（全論文）.pdf](./20261225レゾナンス社会憲章（全論文）.pdf)** : 20261225レゾナンス社会憲章（全論文）。
+<BR>
 ##### 🧪 AIによる論理検証 (AI-Assisted Peer Verification)
 本論文は、主要なLLM（推論・科学・人文・実務の各特化型モデル）による多端的な論理整合性チェックを通過しています。検証の結果、内部矛盾のない堅牢な論理構造を有していることが確認され、**「無修正での採択（Accept as is）」**の評価を得ています。詳細はリポジトリ内の報告書を参照してください。
 
