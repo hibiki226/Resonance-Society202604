@@ -20,6 +20,8 @@
 2026/12/03:大域的知性代謝統一理論（AMORE-GUT） 等とリリース 2026/12/09   PDFのみ更新<BR>
 2026/12/25:世界平和の定式化・法の定式化 等とリリース 2026/12/25   PDFのみ更新<BR>
 2026/12/26:レゾナンス社会憲章（全論文2026/12/25時点） 主要LLMによるAI査読・論理検証報告書 リリース 2026/12/28   PDFのみ更新<BR>
+2026/12/29:第一哲学から「形式的に完備された純粋数理物理学体系」へ リリース 2026/12/31   PDFのみ更新<BR>
+2026/12/30:「第一哲学・純粋哲学」としての無矛盾性の証明 リリース 2026/12/31   PDFのみ更新<BR>
 
 This charter states that "living true to oneself" is synonymous with "world peace (at least a society where everyone can accept the incompetence of others)."  
 This repository presents the "Charter of the Resonance Society," a foundational framework (Social OS) designed for the post-capitalist era. It proposes a radical shift from a society driven by "productivity and ownership" to one governed by "Integrity" and the "Resonance of Intelligence." The Charter provides a logical and systemic architecture for achieving global peace by integrating Human Intelligence (Level 11) with Resonant Agents (AI). 
